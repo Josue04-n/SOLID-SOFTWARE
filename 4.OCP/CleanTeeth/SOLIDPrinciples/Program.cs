@@ -2,7 +2,9 @@
 using CleanTeeth.Domain.ValueObjects;
 using SOLIDPrinciples.Application.Interfaces;
 using SOLIDPrinciples.Application.Services;
+using SOLIDPrinciples.Infrastructure.Notifications.Adapters;
 using SOLIDPrinciples.Infrastructure.Notifications.Emails;
+using SOLIDPrinciples.Infrastructure.Notifications.Messaging;
 using SOLIDPrinciples.Infrastructure.Notifications.Sms;
 using SOLIDPrinciples.Infrastructure.Persistence;
 
@@ -52,17 +54,28 @@ internal class Program
         //IAppointmentRepository repository = new FileAppointmentRepository();
         IAppointmentRepository repository = new DataBaseAppointmentRepository();
 
-        SendGridEmailNotificationService emailService = 
-            new SendGridEmailNotificationService();
+        //MODIFICADO
+        //SendGridEmailNotificationService emailService = 
+        //    new SendGridEmailNotificationService();
+        //TwilioSmsService smsService = new TwilioSmsService();
+        //WhatsAppMessagingService messagingService = new WhatsAppMessagingService();
 
-        TwilioSmsService smsService = new TwilioSmsService();
+        //NUEVO
+        List<INotifactionService> notifactions = new List<INotifactionService>();
+        notifactions.Add(new EmailNotificationService(new SmptpEmailService()));
+        notifactions.Add(new EmailNotificationService(new SendGridEmailNotificationService()));
 
-        // Crear el servicio de citas        
+        notifactions.Add(new SmsNotificationService(new TwilioSmsService()));
+
+        notifactions.Add(new MessagingNotificationService(new WhatsAppMessagingService()));
+
+        // Crear el servicio de cita y realizar la/las notificaciones //NUEVO    
         AppointmentService appointmentService = new AppointmentService(repository,
-           emailService, smsService);
+           notifactions);
 
         // Agendar la cita        
-        appointmentService.Schedule(appointment, patientEmail, patient);
+        //appointmentService.Schedule(appointment, patientEmail, patient);//MODIFICADO
+        appointmentService.Schedule(appointment, patient);//NUEVO
 
         Console.ReadLine();
     }
