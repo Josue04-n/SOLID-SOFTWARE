@@ -6,7 +6,7 @@ namespace SOLIDPrinciples.Infrastructure.Notifications.Adapters;
 
 public class EmailNotificationService : INotifactionService
 {
-    private readonly IEmailService _emailService;    
+    private readonly IEmailService _emailService;   
 
     //DI: Inyección de dependencias por constructor
     public EmailNotificationService(IEmailService emailService)

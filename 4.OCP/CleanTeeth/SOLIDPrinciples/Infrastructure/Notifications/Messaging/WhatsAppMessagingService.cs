@@ -2,6 +2,7 @@
 
 namespace SOLIDPrinciples.Infrastructure.Notifications.Messaging;
 
+// Implementación de la clase
 public class WhatsAppMessagingService : IMessagingService
 {
     public void Send(Patient patient)

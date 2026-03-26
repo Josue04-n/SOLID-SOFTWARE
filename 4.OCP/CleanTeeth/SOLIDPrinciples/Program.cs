@@ -49,18 +49,9 @@ internal class Program
             timeInterval
         );
 
-        // Crear el repositorio de citas y el servicio de notificaciones
-        //var repository = new AppointmentRepository();
-        //IAppointmentRepository repository = new FileAppointmentRepository();
+        // Crear el repositorio de citas y el servicio de notificaciones        
         IAppointmentRepository repository = new DataBaseAppointmentRepository();
-
-        //MODIFICADO
-        //SendGridEmailNotificationService emailService = 
-        //    new SendGridEmailNotificationService();
-        //TwilioSmsService smsService = new TwilioSmsService();
-        //WhatsAppMessagingService messagingService = new WhatsAppMessagingService();
-
-        //NUEVO
+        
         List<INotifactionService> notifactions = new List<INotifactionService>();
         notifactions.Add(new EmailNotificationService(new SmptpEmailService()));
         notifactions.Add(new EmailNotificationService(new SendGridEmailNotificationService()));
@@ -69,13 +60,12 @@ internal class Program
 
         notifactions.Add(new MessagingNotificationService(new WhatsAppMessagingService()));
 
-        // Crear el servicio de cita y realizar la/las notificaciones //NUEVO    
+        // Crear el servicio de cita y realizar la/las notificaciones    
         AppointmentService appointmentService = new AppointmentService(repository,
            notifactions);
 
-        // Agendar la cita        
-        //appointmentService.Schedule(appointment, patientEmail, patient);//MODIFICADO
-        appointmentService.Schedule(appointment, patient);//NUEVO
+        // Agendar la cita 
+        appointmentService.Schedule(appointment, patient);
 
         Console.ReadLine();
     }

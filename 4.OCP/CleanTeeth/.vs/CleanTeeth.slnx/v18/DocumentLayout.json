@@ -5,26 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|e:\\patrones de software\\solid\\solid-software\\4.ocp\\cleanteeth\\solidprinciples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|solutionrelative:solidprinciples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|e:\\patrones de software\\solid\\solid-software\\4.ocp\\cleanteeth\\solidprinciples\\infrastructure\\notifications\\adapters\\messagingnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|solutionrelative:solidprinciples\\infrastructure\\notifications\\adapters\\messagingnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|e:\\patrones de software\\solid\\solid-software\\4.ocp\\cleanteeth\\solidprinciples\\infrastructure\\notifications\\messaging\\whatsappmessagingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|solutionrelative:solidprinciples\\infrastructure\\notifications\\messaging\\whatsappmessagingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|e:\\patrones de software\\solid\\solid-software\\4.ocp\\cleanteeth\\solidprinciples\\infrastructure\\notifications\\messaging\\imessagingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|solutionrelative:solidprinciples\\infrastructure\\notifications\\messaging\\imessagingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|e:\\patrones de software\\solid\\solid-software\\4.ocp\\cleanteeth\\solidprinciples\\application\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|solutionrelative:solidprinciples\\application\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|e:\\patrones de software\\solid\\solid-software\\4.ocp\\cleanteeth\\solidprinciples\\infrastructure\\notifications\\adapters\\smsnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{939CA3AF-EBFA-4BD6-9225-F19A77FEED32}|SOLIDPrinciples\\SOLIDPrinciples.csproj|solutionrelative:solidprinciples\\infrastructure\\notifications\\adapters\\smsnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,47 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MessagingNotificationService.cs",
-              "DocumentMoniker": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Infrastructure\\Notifications\\Adapters\\MessagingNotificationService.cs",
-              "RelativeDocumentMoniker": "SOLIDPrinciples\\Infrastructure\\Notifications\\Adapters\\MessagingNotificationService.cs",
-              "ToolTip": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Infrastructure\\Notifications\\Adapters\\MessagingNotificationService.cs",
-              "RelativeToolTip": "SOLIDPrinciples\\Infrastructure\\Notifications\\Adapters\\MessagingNotificationService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-24T14:57:24.326Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "WhatsAppMessagingService.cs",
-              "DocumentMoniker": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Infrastructure\\Notifications\\Messaging\\WhatsAppMessagingService.cs",
-              "RelativeDocumentMoniker": "SOLIDPrinciples\\Infrastructure\\Notifications\\Messaging\\WhatsAppMessagingService.cs",
-              "ToolTip": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Infrastructure\\Notifications\\Messaging\\WhatsAppMessagingService.cs",
-              "RelativeToolTip": "SOLIDPrinciples\\Infrastructure\\Notifications\\Messaging\\WhatsAppMessagingService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-24T14:55:50.926Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IMessagingService.cs",
-              "DocumentMoniker": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Infrastructure\\Notifications\\Messaging\\IMessagingService.cs",
-              "RelativeDocumentMoniker": "SOLIDPrinciples\\Infrastructure\\Notifications\\Messaging\\IMessagingService.cs",
-              "ToolTip": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Infrastructure\\Notifications\\Messaging\\IMessagingService.cs",
-              "RelativeToolTip": "SOLIDPrinciples\\Infrastructure\\Notifications\\Messaging\\IMessagingService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-24T14:55:46.853Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -83,35 +24,9 @@
               "RelativeDocumentMoniker": "SOLIDPrinciples\\Program.cs",
               "ToolTip": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Program.cs",
               "RelativeToolTip": "SOLIDPrinciples\\Program.cs",
-              "ViewState": "AgIAADsAAAAAAAAAAAAIwD8AAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwD4AAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-24T14:52:45.933Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AppointmentService.cs",
-              "DocumentMoniker": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Application\\Services\\AppointmentService.cs",
-              "RelativeDocumentMoniker": "SOLIDPrinciples\\Application\\Services\\AppointmentService.cs",
-              "ToolTip": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Application\\Services\\AppointmentService.cs",
-              "RelativeToolTip": "SOLIDPrinciples\\Application\\Services\\AppointmentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-24T14:52:41.079Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "SmsNotificationService.cs",
-              "DocumentMoniker": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Infrastructure\\Notifications\\Adapters\\SmsNotificationService.cs",
-              "RelativeDocumentMoniker": "SOLIDPrinciples\\Infrastructure\\Notifications\\Adapters\\SmsNotificationService.cs",
-              "ToolTip": "E:\\Patrones de Software\\SOLID\\SOLID-SOFTWARE\\4.OCP\\CleanTeeth\\SOLIDPrinciples\\Infrastructure\\Notifications\\Adapters\\SmsNotificationService.cs",
-              "RelativeToolTip": "SOLIDPrinciples\\Infrastructure\\Notifications\\Adapters\\SmsNotificationService.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-24T14:48:13.337Z",
+              "WhenOpened": "2026-03-26T13:57:53.753Z",
               "EditorCaption": ""
             }
           ]
